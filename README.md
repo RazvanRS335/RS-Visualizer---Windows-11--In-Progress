@@ -8,6 +8,7 @@ An audio visualizer and synced-lyrics player for Spotify on Windows. It follows 
 - a glass player bar, a cover-flow of previous and upcoming songs, the queue, search and a big clock
 
 RS Visualizer is its own app. It is not affiliated with Spotify.
+
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/36356ad3-1050-4bda-b584-7c37207cde7b" />
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/64dc2208-bfe4-4728-b8ac-84c660f35c91" />
