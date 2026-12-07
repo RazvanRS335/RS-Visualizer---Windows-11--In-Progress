@@ -7,6 +7,9 @@ An audio visualizer and synced-lyrics player for Spotify on Windows. It follows 
 - synced lyrics that rise line by line, with the active line filling word by word
 - a glass player bar, a cover-flow of previous and upcoming songs, the queue, search and a big clock
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/36356ad3-1050-4bda-b584-7c37207cde7b" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/64dc2208-bfe4-4728-b8ac-84c660f35c91" />
+
 RS Visualizer is its own app. It is not affiliated with Spotify.
 
 ## Run it
@@ -51,3 +54,9 @@ Click a side card or a queue row to skip ahead to that song.
 - Spotify developer apps in Development Mode require the **app owner to have Premium**, allow up to **5 users**, and only expose a reduced set of endpoints (search returns at most 10 results).
 - Play, pause, skip, seek and volume need **Premium** and an active Spotify device (just have the desktop app open).
 - The queue and cover-flow depend on Spotify's queue endpoint. If it is unavailable for your app, RS Visualizer still works and shows only the current song.
+
+
+
+
+
+
